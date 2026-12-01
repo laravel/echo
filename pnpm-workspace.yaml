@@ -9,7 +9,7 @@ autoInstallPeers: false
 catalog:
   typescript: ^7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
-  vite-plus: 1.4.0
+  vite-plus: 1.5.1
 overrides:
   vite@*: "catalog:"
   glob@>=9 <14.0.2: ^14.0.4
