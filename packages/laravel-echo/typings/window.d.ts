@@ -11,6 +11,7 @@ declare global {
 
         io?: SocketIoFunction;
         Pusher?: typeof Pusher;
+        Sockudo?: new (key: string, options: any) => Pusher;
 
         Vue?: any;
         axios?: AxiosStatic;

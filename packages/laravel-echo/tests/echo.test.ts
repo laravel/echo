@@ -32,6 +32,11 @@ describe("Echo", () => {
         ).not.toThrow("Broadcaster string mercure is not supported.");
 
         expect(
+            () =>
+                new Echo({ broadcaster: "sockudo", withoutInterceptors: true }),
+        ).not.toThrow("Broadcaster string sockudo is not supported.");
+
+        expect(
             () => new Echo({ broadcaster: "null", withoutInterceptors: true }),
         ).not.toThrow("Broadcaster string null is not supported.");
         expect(
