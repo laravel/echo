@@ -1,12 +1,13 @@
 {
     "name": "laravel-echo",
     "version": "2.6.3",
-    "description": "Laravel Echo library for beautiful Pusher, Socket.IO, and Mercure integration",
+    "description": "Laravel Echo library for beautiful Pusher, Sockudo, Socket.IO, and Mercure integration",
     "keywords": [
         "laravel",
         "pusher",
         "ably",
-        "mercure"
+        "mercure",
+        "sockudo"
     ],
     "homepage": "https://github.com/laravel/echo/tree/2.x/packages/laravel-echo",
     "repository": {
@@ -39,10 +40,14 @@
         "vite-plus": "catalog:"
     },
     "peerDependencies": {
+        "@sockudo/client": "*",
         "pusher-js": "*",
         "socket.io-client": "*"
     },
     "peerDependenciesMeta": {
+        "@sockudo/client": {
+            "optional": true
+        },
         "pusher-js": {
             "optional": true
         },

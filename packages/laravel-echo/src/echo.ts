@@ -13,6 +13,10 @@ import {
     PusherEncryptedPrivateChannel,
     PusherPresenceChannel,
     PusherPrivateChannel,
+    SockudoChannel,
+    SockudoEncryptedPrivateChannel,
+    SockudoPresenceChannel,
+    SockudoPrivateChannel,
     SocketIoChannel,
     SocketIoPresenceChannel,
     SocketIoPrivateChannel,
@@ -23,9 +27,11 @@ import {
     MercureConnector,
     NullConnector,
     PusherConnector,
+    SockudoConnector,
     SocketIoConnector,
     type MercureOptions,
     type PusherOptions,
+    type SockudoOptions,
 } from "./connector";
 import { isConstructor } from "./util";
 
@@ -92,6 +98,8 @@ export default class Echo<T extends keyof Broadcaster> {
                 cluster: "",
                 broadcaster: "pusher",
             });
+        } else if (this.options.broadcaster === "sockudo") {
+            this.connector = new SockudoConnector(this.options);
         } else if (this.options.broadcaster === "socket.io") {
             this.connector = new SocketIoConnector(this.options);
         } else if (this.options.broadcaster === "mercure") {
@@ -333,6 +341,14 @@ export type Broadcaster = {
         encrypted: PusherEncryptedPrivateChannel<"pusher">;
         presence: PusherPresenceChannel<"pusher">;
         options: GenericOptions<"ably"> & Partial<PusherOptions<"ably">>;
+    };
+    sockudo: {
+        connector: SockudoConnector;
+        public: SockudoChannel;
+        private: SockudoPrivateChannel;
+        encrypted: SockudoEncryptedPrivateChannel;
+        presence: SockudoPresenceChannel;
+        options: GenericOptions<"sockudo"> & Partial<SockudoOptions>;
     };
     "socket.io": {
         connector: SocketIoConnector;
