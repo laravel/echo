@@ -22,7 +22,7 @@ export type SockudoSubscriptionOptionsResolver =
 export function sockudoEventPrefix(
     options: EchoOptionsWithDefaults<BroadcastDriver>,
 ): string {
-    return options.protocolVersion === 1 ? "pusher:" : "sockudo:";
+    return options.protocolVersion === 2 ? "sockudo:" : "pusher:";
 }
 
 /**
