@@ -45,6 +45,11 @@ export class SockudoConnector extends PusherConnector<"sockudo"> {
 
         if (typeof this.options.client !== "undefined") {
             this.pusher = this.options.client as Pusher;
+
+            // A reused client already negotiated its protocol; event names must follow it.
+            this.options.protocolVersion =
+                (this.pusher as Pusher & { protocolVersion?: number })
+                    .protocolVersion ?? this.options.protocolVersion;
         } else if (this.options.Sockudo) {
             this.pusher = new this.options.Sockudo(
                 this.options.key,

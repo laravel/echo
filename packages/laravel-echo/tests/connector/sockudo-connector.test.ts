@@ -105,6 +105,19 @@ describe("SockudoConnector", () => {
         expect(echo.connector.pusher).toBe(client);
     });
 
+    test("it follows a reused client's protocol version", () => {
+        const client = Object.assign(new FakeSockudo("app-key", {}), {
+            protocolVersion: 7,
+        });
+        const echo = makeEcho({ client, Sockudo: undefined });
+        const subscribed = vi.fn();
+
+        echo.channel("news").subscribed(subscribed);
+        client.subscriptions["news"].emit("pusher:subscription_succeeded");
+
+        expect(subscribed).toHaveBeenCalledOnce();
+    });
+
     test("it throws when no Sockudo client is available", () => {
         expect(() => makeEcho({ Sockudo: undefined })).toThrow(
             "Sockudo client not found",
