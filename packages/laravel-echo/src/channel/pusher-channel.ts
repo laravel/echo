@@ -86,7 +86,7 @@ export class PusherChannel<
                 "\\",
             );
 
-            let formattedEvent = event.startsWith(namespace)
+            let formattedEvent = event.startsWith(namespace + "\\")
                 ? event.substring(namespace.length + 1)
                 : "." + event;
 
