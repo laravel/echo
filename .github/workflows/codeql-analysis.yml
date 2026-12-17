@@ -13,10 +13,11 @@ name: codeql
 
 on:
   push:
-    branches: [master]
+    branches: [2.x]
   pull_request:
     # The branches below must be a subset of the branches above
-    branches: [master]
+    branches: [2.x]
+  workflow_dispatch:
   schedule:
     - cron: "44 23 * * 1"
 
