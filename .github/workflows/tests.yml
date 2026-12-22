@@ -52,3 +52,36 @@ jobs:
 
       - name: Audit dependencies
         run: pnpm audit
+
+  # Lives here rather than in its own workflow so `needs` can hold the merge until the tests pass.
+  dependabot-auto-merge:
+    needs: tests
+    if: ${{ github.event_name == 'pull_request' && github.actor == 'dependabot[bot]' && github.event.pull_request.user.login == 'dependabot[bot]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Dependabot metadata
+        id: metadata
+        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
+
+      # Dependabot leaves the update type blank when it can't compare versions, so a blank needs a human.
+      - name: Squash-merge patch & minor github-actions updates
+        if: ${{ steps.metadata.outputs.package-ecosystem == 'github_actions' && contains(fromJSON('["version-update:semver-minor", "version-update:semver-patch"]'), steps.metadata.outputs.update-type) && !contains(fromJSON(steps.metadata.outputs.updated-dependencies-json).*.updateType, '') }}
+        run: gh pr merge --squash --match-head-commit "$HEAD_SHA" "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Squash-merge patch & minor npm dev dependency updates
+        if: ${{ steps.metadata.outputs.package-ecosystem == 'npm_and_yarn' && contains(fromJSON('["direct:development", "indirect"]'), steps.metadata.outputs.dependency-type) && contains(fromJSON('["version-update:semver-minor", "version-update:semver-patch"]'), steps.metadata.outputs.update-type) && !contains(fromJSON(steps.metadata.outputs.updated-dependencies-json).*.updateType, '') }}
+        run: gh pr merge --squash --match-head-commit "$HEAD_SHA" "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
