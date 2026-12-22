@@ -29,7 +29,7 @@
         "test": "vp test"
     },
     "devDependencies": {
-        "@types/node": "^24.13.3",
+        "@types/node": "^26.6.6",
         "jsdom": "^30.0.0",
         "laravel-echo": "workspace:^",
         "pusher-js": "^8.4.0",
