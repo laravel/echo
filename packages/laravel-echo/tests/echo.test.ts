@@ -36,7 +36,7 @@ describe("Echo", () => {
         ).not.toThrow("Broadcaster string null is not supported.");
         expect(
             () =>
-                new Echo({
+                new Echo<"function">({
                     broadcaster: NullConnector,
                     withoutInterceptors: true,
                 }),
