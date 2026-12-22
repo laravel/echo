@@ -30,7 +30,7 @@
     },
     "devDependencies": {
         "@types/node": "^24.13.3",
-        "jsdom": "^30.0.0",
+        "jsdom": "^31.0.1",
         "laravel-echo": "workspace:^",
         "pusher-js": "^8.4.0",
         "socket.io-client": "^4.8.1",
