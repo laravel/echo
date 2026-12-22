@@ -29,7 +29,7 @@
         "test": "vp test"
     },
     "devDependencies": {
-        "@types/jquery": "^3.5.32",
+        "@types/jquery": "^4.0.1",
         "@types/node": "^24.13.3",
         "axios": "^1.18.0",
         "jsdom": "^30.0.0",
