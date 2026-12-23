@@ -1,6 +1,33 @@
 # Release Notes
 
-## [Unreleased](https://github.com/laravel/echo/compare/v2.6.3...2.x)
+## [Unreleased](https://github.com/laravel/echo/compare/v2.6.4...2.x)
+
+## [v2.6.4](https://github.com/laravel/echo/compare/v2.6.3...v2.6.4) - 2026-12-22
+
+### What's Changed
+
+* Bump stefanzweifel/git-auto-commit-action from 7.2.0 to 7.2.1 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/568
+* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/571
+* Vulnerable package overrides by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/572
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/575
+* Bump vite-plus from 1.4.0 to 1.5.1 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/576
+* Bump glob from 14.0.4 to 14.0.7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/577
+* Bump minimatch from 11.0.5 to 11.0.10 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/578
+* Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/582
+* Use the .cjs extension for the CommonJS builds so require() works by [@imssurya](https://github.com/imssurya) in https://github.com/laravel/echo/pull/581
+* Override engine.io-client's ws to fix pnpm audit by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/echo/pull/580
+* Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/584
+* Fix CI: semver advisory and CodeQL permissions by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/585
+* Run CodeQL on the 2.x branch by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/586
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/587
+* Bump parse5 to 8.1.1 to fix CI by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/589
+* Wait for tests before auto-merging Dependabot PRs by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/588
+
+### New Contributors
+
+* [@imssurya](https://github.com/imssurya) made their first contribution in https://github.com/laravel/echo/pull/581
+
+**Full Changelog**: https://github.com/laravel/echo/compare/v2.6.3...v2.6.4
 
 ## [v2.6.3](https://github.com/laravel/echo/compare/v2.6.2...v2.6.3) - 2026-10-27
 
@@ -15,11 +42,11 @@
 ### What's Changed
 
 * Ship the Boost skills in the published packages again by [@christophstockinger](https://github.com/christophstockinger) in https://github.com/laravel/echo/pull/560
-* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/561
+* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/561
 * Remove security policy in favor of the org-wide default by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/echo/pull/563
 * Modernize toolchain: Vite+ and TypeScript 7 by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/564
 * Resolve lint warnings in test suites by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/565
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/566
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/566
 
 ### New Contributors
 
@@ -40,11 +67,11 @@
 ### What's Changed
 
 * Add a Mercure connector by [@dunglas](https://github.com/dunglas) in https://github.com/laravel/echo/pull/549
-* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/551
+* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/551
 * fix: exclude internal tsconfig files from npm packages by [@HeinHtet109](https://github.com/HeinHtet109) in https://github.com/laravel/echo/pull/553
 * Allow custom connector classes in the React, Vue, and Svelte wrappers by [@sebestenyb](https://github.com/sebestenyb) in https://github.com/laravel/echo/pull/554
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/555
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/556
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/555
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/556
 
 ### New Contributors
 
@@ -58,20 +85,20 @@
 
 ### What's Changed
 
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/533
-* Bump actions/setup-node from 6.4.0 to 7.0.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/534
-* Bump axios from 1.16.0 to 1.18.0 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/535
-* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/536
-* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/537
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/533
+* Bump actions/setup-node from 6.4.0 to 7.0.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/534
+* Bump axios from 1.16.0 to 1.18.0 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/535
+* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/536
+* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/537
 * build: resolve pnpm/Node toolchain mismatch, prune obsolete overrides, upgrade [@testing-library](https://github.com/testing-library)/react by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/540
 * build: upgrade eslint to 10 and testing-library packages by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/541
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/543
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/543
 * build: upgrade to vite 8 and migrate to unplugin-dts by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/542
-* [2.x] Resolve React Native consumers to the CommonJS bundle by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/544
-* [2.x] Add tsc type checking to CI and fix the type errors it surfaced by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/545
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/546
-* [2.x] Upgrade to pnpm 12 and resolve vulnerabilities by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/547
-* [2.x] Upgrade TypeScript to v6 and Vitest to v5 by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/548
+* \[2.x\] Resolve React Native consumers to the CommonJS bundle by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/544
+* \[2.x\] Add tsc type checking to CI and fix the type errors it surfaced by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/545
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/546
+* \[2.x\] Upgrade to pnpm 12 and resolve vulnerabilities by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/547
+* \[2.x\] Upgrade TypeScript to v6 and Vitest to v5 by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/548
 
 **Full Changelog**: https://github.com/laravel/echo/compare/v2.4.0...v2.5.0
 
@@ -80,15 +107,15 @@
 ### What's Changed
 
 * Enable Dependabot auto-merge by [@nunomaduro](https://github.com/nunomaduro) in https://github.com/laravel/echo/pull/518
-* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/519
-* Bump github/codeql-action from 4.36.1 to 4.36.2 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/524
-* Bump esbuild from 0.25.11 to 0.28.1 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/523
-* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/525
-* Bump vite from 6.4.2 to 6.4.3 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/526
+* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/519
+* Bump github/codeql-action from 4.36.1 to 4.36.2 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/524
+* Bump esbuild from 0.25.11 to 0.28.1 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/523
+* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/525
+* Bump vite from 6.4.2 to 6.4.3 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/526
 * Replace socket.io-client imports with a local type shim in echo.d.ts by [@lazerg](https://github.com/lazerg) in https://github.com/laravel/echo/pull/529
 * Update NPM dependencies by [@crynobone](https://github.com/crynobone) in https://github.com/laravel/echo/pull/527
 * Fix presence and whisper examples in echo-react Boost skill by [@lazerg](https://github.com/lazerg) in https://github.com/laravel/echo/pull/530
-* Bump stefanzweifel/git-auto-commit-action from 7.1.0 to 7.2.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/531
+* Bump stefanzweifel/git-auto-commit-action from 7.1.0 to 7.2.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/531
 * Add `useChannel` hooks by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/532
 
 ### New Contributors
@@ -114,26 +141,26 @@
 
 ### What's Changed
 
-* Bump axios from 1.13.5 to 1.15.0 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/487
+* Bump axios from 1.13.5 to 1.15.0 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/487
 * Refactor useConnectionStatus by [@ezra-obiwale](https://github.com/ezra-obiwale) in https://github.com/laravel/echo/pull/488
 * Target ES2022 by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/489
 * Mark pusher-js and socket.io-client as optional peerDependencies by [@YasserB94](https://github.com/YasserB94) in https://github.com/laravel/echo/pull/492
 * Pin GitHub Actions to commit SHAs and add Dependabot config by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/493
-* Bump the github-actions group with 5 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/494
+* Bump the github-actions group with 5 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/494
 * Bump pnpm to 11 in workflow and audit dependencies by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/496
-* Bump axios from 1.15.0 to 1.15.2 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/497
-* Bump lodash from 4.17.21 to 4.17.23 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/500
-* Bump postcss from 8.5.8 to 8.5.14 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/501
-* Bump flatted from 3.3.3 to 3.4.2 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/502
-* Bump socket.io-parser from 4.2.4 to 4.2.6 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/503
-* Bump minimatch from 3.0.8 to 9.0.9 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/504
-* Bump svelte from 5.55.1 to 5.55.7 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/506
-* Bump devalue from 5.6.4 to 5.8.1 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/505
-* Bump github/codeql-action from 4.35.4 to 4.35.5 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/507
-* Bump ws from 8.17.1 to 8.20.1 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/508
-* Bump js-cookie from 3.0.5 to 3.0.7 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/509
-* Bump github/codeql-action from 4.35.5 to 4.36.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/510
-* Bump axios from 1.15.2 to 1.16.0 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/511
+* Bump axios from 1.15.0 to 1.15.2 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/497
+* Bump lodash from 4.17.21 to 4.17.23 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/500
+* Bump postcss from 8.5.8 to 8.5.14 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/501
+* Bump flatted from 3.3.3 to 3.4.2 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/502
+* Bump socket.io-parser from 4.2.4 to 4.2.6 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/503
+* Bump minimatch from 3.0.8 to 9.0.9 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/504
+* Bump svelte from 5.55.1 to 5.55.7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/506
+* Bump devalue from 5.6.4 to 5.8.1 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/505
+* Bump github/codeql-action from 4.35.4 to 4.35.5 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/507
+* Bump ws from 8.17.1 to 8.20.1 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/508
+* Bump js-cookie from 3.0.5 to 3.0.7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/509
+* Bump github/codeql-action from 4.35.5 to 4.36.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/510
+* Bump axios from 1.15.2 to 1.16.0 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/511
 * Remove unused Babel dependencies and tslib from all packages by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/512
 * feat: add useSocketId() hook to React, Vue and Svelte adapters by [@hectorgrecco](https://github.com/hectorgrecco) in https://github.com/laravel/echo/pull/499
 * Fix WebSocket channel leak on React component unmount (fixes laravel/echo#475) by [@JoshSalway](https://github.com/JoshSalway) in https://github.com/laravel/echo/pull/483
@@ -154,7 +181,7 @@
 
 ### What's Changed
 
-* Bump vite from 6.4.1 to 6.4.2 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/486
+* Bump vite from 6.4.1 to 6.4.2 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/486
 
 **Full Changelog**: https://github.com/laravel/echo/compare/v2.3.3...v2.3.4
 
@@ -179,7 +206,7 @@
 ### What's Changed
 
 * fix: prevent isConstructor from executing constructor side effects by [@valentin-dufois](https://github.com/valentin-dufois) in https://github.com/laravel/echo/pull/476
-* Bump axios from 1.12.0 to 1.13.5 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/477
+* Bump axios from 1.12.0 to 1.13.5 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/477
 * Add Boost skills for Echo, Vue, and React packages by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/echo/pull/480
 * fix: useEchoNotification callback not firing after re-render by [@pataar](https://github.com/pataar) in https://github.com/laravel/echo/pull/481
 
@@ -230,7 +257,7 @@
 
 ### What's Changed
 
-* Bump vite from 5.4.20 to 5.4.21 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/462
+* Bump vite from 5.4.20 to 5.4.21 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/462
 * Add callback to memorize leave function. by [@AntonGreger](https://github.com/AntonGreger) in https://github.com/laravel/echo/pull/464
 
 ### New Contributors
@@ -268,8 +295,8 @@
 
 ### What's Changed
 
-* Bump vite from 5.4.19 to 5.4.20 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/451
-* Bump axios from 1.9.0 to 1.12.0 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/echo/pull/452
+* Bump vite from 5.4.19 to 5.4.20 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/451
+* Bump axios from 1.9.0 to 1.12.0 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/452
 * Publish in CI by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/455
 * Fix PNPM publishing by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/456
 
@@ -331,10 +358,10 @@
 
 ## [v2.0.2](https://github.com/laravel/echo/compare/v2.0.0...v2.0.2) - 2025-02-18
 
-- [2.x] Fix TS errors with `skipLibCheck: false` by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/echo/pull/416
+- \[2.x\] Fix TS errors with `skipLibCheck: false` by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/echo/pull/416
 
 ## v2.0.0 - 2025-02-11
 
 - Fix TypeScript Error in `isConstructor` by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/echo/pull/412
-- [2.0] Major package upgrades, better TypeScript support, smaller build by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/echo/pull/413
-- [2.x] move tslib to dev deps by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/echo/pull/414
+- \[2.0\] Major package upgrades, better TypeScript support, smaller build by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/echo/pull/413
+- \[2.x\] move tslib to dev deps by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/echo/pull/414

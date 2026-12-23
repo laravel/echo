@@ -39,7 +39,7 @@ const config: UserConfig = (() => {
                 entry: resolve(import.meta.dirname, "src/echo.ts"),
                 formats: ["es", "cjs"],
                 fileName: (format, entryName) => {
-                    return `${entryName}.${format === "es" ? "js" : "common.js"}`;
+                    return `${entryName}.${format === "es" ? "js" : "common.cjs"}`;
                 },
             },
             emptyOutDir: true,

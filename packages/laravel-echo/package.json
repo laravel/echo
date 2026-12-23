@@ -1,6 +1,6 @@
 {
     "name": "laravel-echo",
-    "version": "2.6.3",
+    "version": "2.6.4",
     "description": "Laravel Echo library for beautiful Pusher, Socket.IO, and Mercure integration",
     "keywords": [
         "laravel",
@@ -18,7 +18,7 @@
         "name": "Taylor Otwell"
     },
     "type": "module",
-    "main": "dist/echo.common.js",
+    "main": "dist/echo.common.cjs",
     "module": "dist/echo.js",
     "types": "dist/echo.d.ts",
     "scripts": {
@@ -29,10 +29,10 @@
         "test": "vp test"
     },
     "devDependencies": {
-        "@types/jquery": "^3.5.32",
+        "@types/jquery": "^4.0.1",
         "@types/node": "^24.13.3",
         "axios": "^1.18.0",
-        "jsdom": "^30.0.0",
+        "jsdom": "^31.0.1",
         "pusher-js": "^8.4.0",
         "socket.io-client": "^4.8.3",
         "typescript": "catalog:",
@@ -63,7 +63,7 @@
         ".": {
             "types": "./dist/echo.d.ts",
             "import": "./dist/echo.js",
-            "require": "./dist/echo.common.js"
+            "require": "./dist/echo.common.cjs"
         },
         "./iife": "./dist/echo.iife.js"
     },

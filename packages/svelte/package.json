@@ -1,6 +1,6 @@
 {
     "name": "@laravel/echo-svelte",
-    "version": "2.6.3",
+    "version": "2.6.4",
     "description": "Svelte 5 runes for seamless integration with Laravel Echo.",
     "keywords": [
         "laravel",
@@ -18,7 +18,7 @@
         "name": "Taylor Otwell"
     },
     "type": "module",
-    "main": "dist/index.common.js",
+    "main": "dist/index.common.cjs",
     "module": "dist/index.js",
     "types": "dist/index.d.ts",
     "scripts": {
@@ -30,7 +30,7 @@
     },
     "devDependencies": {
         "@types/node": "^24.13.3",
-        "jsdom": "^30.0.0",
+        "jsdom": "^31.0.1",
         "laravel-echo": "workspace:^",
         "pusher-js": "^8.4.0",
         "socket.io-client": "^4.8.1",
@@ -65,7 +65,7 @@
             "types": "./dist/index.d.ts",
             "svelte": "./dist/index.js",
             "import": "./dist/index.js",
-            "require": "./dist/index.common.js"
+            "require": "./dist/index.common.cjs"
         }
     },
     "svelte": "./dist/index.js",
