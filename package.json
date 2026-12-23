@@ -9,7 +9,7 @@
     "author": {
         "name": "Taylor Otwell"
     },
-    "packageManager": "pnpm@12.3.4",
+    "packageManager": "pnpm@12.30.1",
     "scripts": {
         "test": "pnpm -r --parallel --no-sort --if-present run test",
         "build": "pnpm -r --if-present run build",
