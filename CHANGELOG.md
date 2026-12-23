@@ -1,6 +1,23 @@
 # Release Notes
 
-## [Unreleased](https://github.com/laravel/echo/compare/v2.6.4...2.x)
+## [Unreleased](https://github.com/laravel/echo/compare/v2.6.5...2.x)
+
+## [v2.6.5](https://github.com/laravel/echo/compare/v2.6.4...v2.6.5) - 2026-12-23
+
+### What's Changed
+
+* Bump the npm-dev group with 9 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/590
+* Bump [@types](https://github.com/types)/jquery from 3.5.34 to 4.0.1 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/594
+* Bump jsdom from 30.0.1 to 31.0.1 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/591
+* Bump vite-plus from 1.5.1 to 1.10.0 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/echo/pull/592
+* Bump pnpm to 12.30.1 to fix the audit failure by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/echo/pull/595
+* \[2.x\] Add acquire() and release() to share channels between listeners by [@pascalbaljet](https://github.com/pascalbaljet) in https://github.com/laravel/echo/pull/569
+
+### New Contributors
+
+* [@pascalbaljet](https://github.com/pascalbaljet) made their first contribution in https://github.com/laravel/echo/pull/569
+
+**Full Changelog**: https://github.com/laravel/echo/compare/v2.6.4...v2.6.5
 
 ## [v2.6.4](https://github.com/laravel/echo/compare/v2.6.3...v2.6.4) - 2026-12-22
 
