@@ -30,7 +30,7 @@
     },
     "devDependencies": {
         "@types/jquery": "^4.0.1",
-        "@types/node": "^24.13.3",
+        "@types/node": "^25.9.12",
         "axios": "^1.18.0",
         "jsdom": "^31.0.1",
         "pusher-js": "^8.4.0",
