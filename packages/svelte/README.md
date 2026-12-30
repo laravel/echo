@@ -48,29 +48,27 @@ The `useConnectionStatus` function provides **reactive** connection status that 
 
 ```svelte
 <script>
-import { useConnectionStatus } from "@laravel/echo-svelte";
+    import { useConnectionStatus } from "@laravel/echo-svelte";
 
-const status = useConnectionStatus(); // Automatically updates when status changes
+    const status = useConnectionStatus(); // Automatically updates when status changes
 
-function getStatusColor(status) {
-    switch (status) {
-        case "connected":
-            return "green";
-        case "connecting":
-            return "yellow";
-        case "reconnecting":
-            return "orange";
-        case "failed":
-            return "red";
-        default:
-            return "gray";
+    function getStatusColor(status) {
+        switch (status) {
+            case "connected":
+                return "green";
+            case "connecting":
+                return "yellow";
+            case "reconnecting":
+                return "orange";
+            case "failed":
+                return "red";
+            default:
+                return "gray";
+        }
     }
-}
 </script>
 
-<div style="color: {getStatusColor(status())}">
-    Connection: {status()}
-</div>
+<div style="color: {getStatusColor(status())}">Connection: {status()}</div>
 ```
 
 ### Status Values
